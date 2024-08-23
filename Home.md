@@ -6,8 +6,8 @@ As an open-source platform, EMR4All is committed to empowering healthcare provid
 
 For a video guide on setting up EMR4All, please visit:
 
-  ** English Version:** https://youtu.be/JWtVs9gXq-M
-  ** French Version: **https://youtu.be/mPcz1-uyl6c?si=mO-pughkkY_fbN0i
+  English Version: https://youtu.be/JWtVs9gXq-M
+  French Version: https://youtu.be/mPcz1-uyl6c?si=mO-pughkkY_fbN0i
 
 
 ## Vision for EMR4All
@@ -18,8 +18,8 @@ EMR4All is designed for non-profit use, and all contributors are expected to adh
 
 The visionary behind this platform, Benjamin Nyange, presents the following infrastructure, which is expected to extend the use of EMR4All. Contributions from the community are welcome to support this initiative.
 
-    **Video Infrastructure in English:** https://youtu.be/vZ9ngpq1Ptc?si=dfAHjZaiTkL2vzz8
-    **Video Infrastructure in French:** https://youtu.be/hq5EVVdRkrs?si=QnRbfK6btvdxUiTz
+    Video Infrastructure in English: https://youtu.be/vZ9ngpq1Ptc?si=dfAHjZaiTkL2vzz8
+    Video Infrastructure in French: https://youtu.be/hq5EVVdRkrs?si=QnRbfK6btvdxUiTz
 
 ## Open Source and Community Contributions
 
