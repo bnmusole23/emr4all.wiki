@@ -1,4 +1,4 @@
-# Welcome to the emr4all wiki!
+## Welcome to the emr4all wiki!
 
 EMR4All is an open-source platform designed to empower healthcare providers in remote and resource-limited settings by offering a portable and scalable solution for Electronic Medical Records (EMRs). Built on the Raspberry Pi 5 and leveraging the OpenMRS 2.0 platform, EMR4All aims to streamline patient data management and care coordination in environments where traditional infrastructure may be lacking.
 
