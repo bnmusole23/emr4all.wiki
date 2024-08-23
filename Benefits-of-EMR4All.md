@@ -1,8 +1,7 @@
 ## **EMR4All Wiki Page**
 
 ### **Table of Contents**
-1. [Overview](#overview)
-2. [Benefits of EMR4All](#benefits-of-emr4all)
+[Benefits of EMR4All](#benefits-of-emr4all)
    - [Affordability and Accessibility](#affordability-and-accessibility)
    - [User-Friendly Interface](#user-friendly-interface)
    - [Enhanced Data Security](#enhanced-data-security)
