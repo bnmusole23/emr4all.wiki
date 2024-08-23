@@ -1,8 +1,4 @@
-Here is the corrected and refined version of the wiki page with an updated Table of Contents:
-
----
-
-## **Table of Contents**
+**Table of Contents**
 1. [Introduction](#introduction)
 2. [Overview](#overview)
 3. [What to Expect from EMR4All](#what-to-expect-from-emr4all)
