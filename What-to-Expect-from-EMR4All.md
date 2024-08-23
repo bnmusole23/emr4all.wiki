@@ -1,10 +1,16 @@
-**Table of Contents**
-1. [Overview](#overview)
-2. [What to Expect from EMR4All](#what-to-expect-from-emr4all)
-3. [Key Features](#key-features)
-4. [Implementation Outcomes](#implementation-outcomes)
-5. [Technical Support](#technical-support)
-6. [Contact Information](#contact-information)
+Here is the corrected and refined version of the wiki page with an updated Table of Contents:
+
+---
+
+## **Table of Contents**
+1. [Introduction](#introduction)
+2. [Overview](#overview)
+3. [What to Expect from EMR4All](#what-to-expect-from-emr4all)
+4. [Key Features](#key-features)
+5. [Implementation Outcomes](#implementation-outcomes)
+6. [Technical Support](#technical-support)
+7. [Community Contributions](#community-contributions)
+8. [Contact Information](#contact-information)
 
 ---
 
@@ -22,9 +28,9 @@ As an open-source platform, EMR4All is committed to empowering healthcare provid
 
 For a video guide on setting up EMR4All, please visit:
 
-*   English Version: https://youtu.be/JWtVs9gXq-M
-*   French Version: https://youtu.be/mPcz1-uyl6c?si=mO-pughkkY_fbN0i
- 
+*   [English Version](https://youtu.be/JWtVs9gXq-M)
+*   [French Version](https://youtu.be/mPcz1-uyl6c?si=mO-pughkkY_fbN0i)
+
 ---
 
 ## **What to Expect from EMR4All**
@@ -79,19 +85,22 @@ The EMR4All project is built on the principles of open-source development, and t
 
 The initial code version, v0.1, was developed with support from various contributors, and the project aims to support healthcare workers in challenging environments by providing a robust and accessible tool for managing patient data.
 
-**EMR4All is intended for non-commercial use only**. There is no cost for accessing the source code or for receiving guidance on its deployment. We encourage everyone interested in contributing to reach out if they need support or wish to discuss pilot programs and collaborations.
-Contributors  are welcome to support this initiative.
+**EMR4All is intended for non-commercial use only**. There is no cost for accessing the source code or for receiving guidance on its deployment. Contributions are welcome to support the initiative, and there is no fee or hidden information required.
 
-* Video Infrastructure in English: https://youtu.be/vZ9ngpq1Ptc?si=dfAHjZaiTkL2vzz8
-* Video Infrastructure in French: https://youtu.be/hq5EVVdRkrs?si=QnRbfK6btvdxUiTz
+For video guides on infrastructure, please visit:
 
-For more information or to get involved, please visit the project website or reach out directly. We are committed to transparency and collaboration and are happy to assist with any inquiries related to the EMR4All project.
+* [English Video Guide](https://youtu.be/vZ9ngpq1Ptc?si=dfAHjZaiTkL2vzz8)
+* [French Video Guide](https://youtu.be/hq5EVVdRkrs?si=QnRbfK6btvdxUiTz)
 
-**Contact Information**
+For more information or to get involved, please visit the project website. We are committed to transparency and collaboration and are happy to assist with any inquiries related to the EMR4All project.
+
+---
+
+## **Contact Information**
 
 For guidance on contributing or to provide support and answer questions related to the project, please contact:
 
 **Benjamin Nyange MUSOLE**  
 [bnmusole@gmail.com](mailto:bnmusole@gmail.com)
 
-
+---
