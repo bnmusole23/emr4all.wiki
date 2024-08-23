@@ -4,7 +4,7 @@ EMR4All is an open-source platform designed to empower healthcare providers in r
 
 ## Open Source and Community Contributions
 
-The EMR4All project is rooted in the principles of open-source development, inviting everyone in the global community to contribute to its growth and improvement. The initial code version, v0.1, was developed by Benjamin Nyange Musole, who also envisioned this platform. Kevin Oyowe provided crucial technical support for the successful implementation of OpenMRS v2.0, while Benjamin Nyange played a pivotal role in the equipment testing and selection process.
+The EMR4All project is rooted in the principles of open-source development, inviting everyone in the global community to contribute to its growth and improvement. The initial code version, v0.1, was developed by **Benjamin Nyange Musole,** who also envisioned this platform. **Kevin Oyowe** provided crucial technical support for the successful implementation of OpenMRS v2.0, while Benjamin Nyange played a pivotal role in the equipment testing and selection process.
 
 ## Vision for EMR4All
 
@@ -13,3 +13,5 @@ This platform is intended to serve as a vital tool for healthcare workers operat
 ## Legacy and Impact
 
 EMR4All is designed for non-profit use, and all contributors are expected to adhere to Opensource regulations and respect source code protection not intended to use for commercial purpose.
+
+
