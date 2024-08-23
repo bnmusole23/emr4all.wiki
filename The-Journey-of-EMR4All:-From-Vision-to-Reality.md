@@ -1,4 +1,4 @@
-### **The Journey of EMR4All: From Vision to Reality**
+**The Journey of EMR4All: From Vision to Reality**
 
 **Table of Contents**
 
