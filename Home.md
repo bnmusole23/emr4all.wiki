@@ -29,4 +29,4 @@ Open Source and Community Contributions
 
 The EMR4All project is rooted in the principles of open-source development, inviting everyone in the global community to contribute to its growth and improvement. The initial code version, v0.1, was developed by Benjamin Nyange Musole, who also envisioned this platform. Kevin Oyowe provided crucial technical support for the successful implementation of OpenMRS v2.0, while Benjamin Nyange played a pivotal role in the equipment testing and selection process.
 
-For more information or to contribute to the project, the visionary, Benjamin Nyange Musole, can be reached via email at bnmusole@gmail.com or nyangebenjamin@gmail.com.
+For more information or to contribute to the project, the visionary, Benjamin Nyange Musole, can be reached via email at bnmusole@gmail.com 
