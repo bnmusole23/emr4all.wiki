@@ -8,12 +8,23 @@
 
 ---
 
-## **Overview**
+## **Introduction**
 
 Universal health coverage is vital for ensuring that everyone has access to necessary health services. Primary healthcare is essential for addressing a range of health needs, from promotion and prevention to treatment and palliative care. However, many primary care facilities in low- and middle-income countries (LMICs) struggle with inadequate infrastructure, including unreliable electricity and limited internet access.
 
-The EMR4All project aims to overcome these challenges by providing an affordable and portable electronic medical records (EMR) solution. This project utilizes a compact Raspberry Pi 4 server combined with the OpenMRS platform to create a scalable and reliable tool for managing patient records, even in resource-constrained environments.
+The EMR4All project aims to overcome these challenges by providing an affordable and portable electronic medical records (EMR) solution. This project utilizes a compact Raspberry Pi server combined with the OpenMRS platform to create a scalable and reliable tool for managing patient records, even in resource-constrained environments.
 
+## **Overview**
+
+EMR4All is a portable and mobile solution designed for deploying Electronic Medical Records (EMRs) in remote health facilities and mobile clinics. Built on the Raspberry Pi 5, EMR4All leverages the OpenMRS 2.0 platform to provide a robust and scalable system that operates without the need for extensive network infrastructure. This kit is intended to support healthcare providers in remote and resource-limited settings by offering a lightweight, portable solution for patient data management and care coordination.
+
+As an open-source platform, EMR4All is committed to empowering healthcare providers in challenging environments by streamlining patient data management and enhancing care coordination where traditional infrastructure is unavailable.
+
+For a video guide on setting up EMR4All, please visit:
+
+*   English Version: https://youtu.be/JWtVs9gXq-M
+*   French Version: https://youtu.be/mPcz1-uyl6c?si=mO-pughkkY_fbN0i
+ 
 ---
 
 ## **What to Expect from EMR4All**
@@ -62,10 +73,25 @@ For more information and support, please visit the [EMR4All GitHub repository](h
 
 ---
 
-## **Contact Information**
+## **Community Contributions**
 
-For additional details about the EMR4All project or to discuss potential pilot programs and collaborations, please contact:
+The EMR4All project is built on the principles of open-source development, and the source code is freely available for anyone to deploy and use. We welcome contributions from individuals and organizations who wish to help expand and improve the platform. 
+
+The initial code version, v0.1, was developed with support from various contributors, and the project aims to support healthcare workers in challenging environments by providing a robust and accessible tool for managing patient data.
+
+**EMR4All is intended for non-commercial use only**. There is no cost for accessing the source code or for receiving guidance on its deployment. We encourage everyone interested in contributing to reach out if they need support or wish to discuss pilot programs and collaborations.
+Contributors  are welcome to support this initiative.
+
+* Video Infrastructure in English: https://youtu.be/vZ9ngpq1Ptc?si=dfAHjZaiTkL2vzz8
+* Video Infrastructure in French: https://youtu.be/hq5EVVdRkrs?si=QnRbfK6btvdxUiTz
+
+For more information or to get involved, please visit the project website or reach out directly. We are committed to transparency and collaboration and are happy to assist with any inquiries related to the EMR4All project.
+
+**Contact Information**
+
+For guidance on contributing or to provide support and answer questions related to the project, please contact:
 
 **Benjamin Nyange MUSOLE**  
 [bnmusole@gmail.com](mailto:bnmusole@gmail.com)
+
 
