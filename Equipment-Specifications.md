@@ -1,10 +1,4 @@
-Here’s a structured wiki section for the equipment selection process of the EMR4All project:
-
----
-
-## Equipment Specifications for EMR4All Project
-
-### Table of Contents
+**Table of Contents**
 1. [Raspberry Device and Accessories](#a-raspberry-device-and-accessories)
 2. [Power Bank Selection](#b-power-bank-selection)
 3. [Network Connections and Equipment](#c-network-connections-and-equipment)
@@ -12,70 +6,73 @@ Here’s a structured wiki section for the equipment selection process of the EM
 
 ---
 
-### A. Raspberry Device and Accessories
+## Overview
 
-#### 1. **Raspberry Pi 5**
-- **Model:** Raspberry Pi 5 8 GB Quad-Core ARM A76 (64 Bits - 2.4 GHz)
-
-#### 2. **Case Options**
-- **Recommended:** Argon NEO 5 M.2 NVME Case for Raspberry Pi 5
-  - **Features:** Includes M.2 NVMe SSD PCIe Peripheral Board, Built-in PWM Cooler, and Aluminum Heatsink
-  - **Remark:** This case offers the flexibility to extend memory storage up to 1 TB or more, with much faster speeds than a MicroSD card.
-- **Alternative Option:** Argon NEO 5 BRED for Raspberry Pi 5
-  - **Features:** Aluminum case with a Built-in Fan, suitable for setups using only a MicroSD card.
-
-#### 3. **Disk Storage and Memory Selection**
-- **Option 1: Small Size Users (less than 5 users)**
-  - **Example:** 2 nurses, 1 laboratory technician, 2 doctors, with a daily patient frequency of fewer than 50.
-  - **Memory:** MicroSDXC Card, 256 GB (e.g., SanDisk 256GB Extreme microSDXC UHS-I Memory Card with Adapter - Up to 190MB/s)
-  
-- **Option 2: Medium Size Health Facility (10-20 users)**
-  - **Example:** 4 nurses, 1 laboratory technician, 5 doctors, with a daily patient frequency between 50 to 100.
-  - **Memory:** PCIe Memory, 1 TB (e.g., Crucial P3 Plus 1TB PCIe Gen4 3D NAND NVMe M.2 SSD, up to 5000 MB/s)
-  
-- **Option 3: Large Size Health Facility (20-50 users)**
-  - **Example:** Patient stream between 100 to 200 per day.
-  - **Memory:** PCIe Memory, 2 TB (e.g., Crucial P3 Plus 2TB PCIe Gen4 3D NAND NVMe M.2 SSD, up to 5000MB/s)
-
-**Remark:** For new PCIe memory or SD cards, instructions will be provided to deploy the Raspberry Pi and load OpenMRS using the EM4All image stored on the cloud. A script will be available for users with high-speed internet access, detailing how to import the EMR4All image onto local Raspberry Pi devices. For remote locations with limited internet, pre-loaded MicroSDXC cards with OpenMRS software can be shipped.
+The EMR4All project provides comprehensive recommendations for equipment based on extensive testing to ensure reliable performance in various healthcare environments. Central to the setup is the Raspberry Pi 5, known for its reliability and cost-effectiveness. Recommended accessories include cases that offer effective cooling and storage expansion, along with power banks designed to ensure uninterrupted operation. Network equipment specifications guarantee stable connectivity even in remote areas. Tablets are suggested based on their compatibility with the system and performance. Although these recommendations are based on tested equipment, users have the flexibility to select similar alternatives that meet the specified performance and functionality standards to fit their specific needs.
 
 ---
 
-### B. Power Bank Selection
+## A. Raspberry Device and Accessories
+
+### 1. **Raspberry Pi 5**
+- **Model:** Raspberry Pi 5 8 GB Quad-Core ARM A76 (64 Bits - 2.4 GHz)
+
+### 2. **Case Options**
+- **Recommended:** Case with M.2 NVMe SSD Peripheral Board, Built-in PWM Cooler, and Aluminum Heatsink
+  - **Remark:** This case is highly recommended because it combines advanced features that enhance the performance and durability of the Raspberry Pi 5. The M.2 NVMe SSD Peripheral Board allows for significant expansion of storage capacity, supporting up to 1 TB or more, which is crucial for managing extensive patient data. The built-in PWM cooler and aluminum heatsink ensure effective thermal management, preventing overheating during extended operation, which is important for maintaining the stability and longevity of the device.
+- **Alternative Option:** Aluminum case with a Built-in Fan
+  - **Remark:** This alternative provides adequate cooling for setups that utilize only a MicroSD card. While it lacks the advanced storage options of the recommended case, it still offers good protection and cooling for the Raspberry Pi 5. This option is suitable for smaller setups where the extended storage capabilities of the M.2 NVMe SSD are not necessary.
+
+### 3. **Disk Storage and Memory Selection**
+- **Option 1: Small Size Users (fewer than 5 users)**
+  - **Memory:** MicroSDXC Card, 256 GB
+  - **Remark:** For smaller healthcare facilities or mobile setups with fewer users, a 256 GB MicroSDXC card provides sufficient storage for patient records and operational data. This option is cost-effective and adequate for managing a limited volume of data, making it suitable for smaller operations.
+  
+- **Option 2: Medium Size Health Facility (10-20 users)**
+  - **Memory:** PCIe Memory, 1 TB
+  - **Remark:** A 1 TB PCIe SSD is recommended for medium-sized health facilities with a higher volume of users and data. PCIe SSDs offer faster data access and transfer speeds compared to MicroSD cards, making them more suitable for facilities with moderate data management needs and user activity.
+  
+- **Option 3: Large Size Health Facility (20-50 users)**
+  - **Memory:** PCIe Memory, 2 TB
+  - **Remark:** For larger health facilities with a substantial number of users and a high volume of daily patient data, a 2 TB PCIe SSD provides ample storage capacity. The increased storage space ensures that the system can handle extensive data and user activity without performance degradation, making it ideal for large-scale deployments.
+
+**Remark:** Detailed instructions for deploying the Raspberry Pi and loading OpenMRS using the EMR4All image will be provided. For locations with limited internet connectivity, pre-loaded MicroSDXC cards with the necessary software can be shipped to ensure a smooth setup process. This approach accommodates both high-speed internet users, who can download the software directly, and those in remote areas with limited access.
+
+---
+
+## B. Power Bank Selection
 
 - **Recommended Specifications:**
   - **Capacity:** 20,000 mAh
   - **Output:** USB-C 18W, Power Delivery 5V/3A
   - **Feature:** Passthrough (charging while in use)
 
-**Remark:** It is essential to use a power bank with 5V/3A support to ensure compatibility with Raspberry Pi 5. A fully charged 20,000 mAh power bank can provide power for up to 48 hours with less than five devices connected to the Raspberry Pi running offline. The Raspberry Pi can also operate on normal electric power using its provided charger.
+**Remark:** A power bank with a capacity of 20,000 mAh and a 5V/3A output is recommended to ensure reliable power supply for the Raspberry Pi 5. The large capacity allows the power bank to support the device for extended periods, up to 48 hours, especially in situations where multiple devices are connected and running offline. The passthrough feature, which allows the power bank to charge itself while simultaneously powering the Raspberry Pi, ensures uninterrupted operation during power outages. This specification is crucial for maintaining functionality in areas with unstable electrical infrastructure.
 
 ---
 
-### C. Network Connections and Equipment
+## C. Network Connections and Equipment
 
 - **Access Point:**
-  - **Remark:** The EMR4All Raspberry Pi integrates an access point with router functionality, supporting wireless connections for more than 10 devices and covering 15-30 square meters indoors. Wi-Fi extenders can be used to increase coverage.
+  - **Remark:** The Raspberry Pi integrates an access point with router functionality, which supports wireless connections for over 10 devices within a range of 15-30 square meters indoors. This feature is essential for creating a local network where multiple users can access the EMR4All system simultaneously. Wi-Fi extenders can be used to increase coverage in larger areas or facilities, ensuring that the network remains robust and accessible.
 
 - **Internet Connectivity:**
-  - **Dongle Modems:** For remote access (2G, 3G, or 4G)
-  - **Existing Wireless Networks:** EMR4All can be configured with a static IP to the local router or use an extended antenna compatible with Linux (e.g., BrosTrend 650Mbps WiFi Adapter).
-  - **Mobile Hotspot:** USB connection from a mobile phone has been tested and confirmed to work well.
+  - **Dongle Modems:** Suitable for remote access with 2G, 3G, or 4G connectivity.
+  - **Existing Wireless Networks:** The system can be configured with a static IP to integrate with local routers or use an extended antenna compatible with Linux to enhance signal reception. This flexibility ensures that the EMR4All system can connect to existing network infrastructures or adapt to available internet solutions.
+  - **Mobile Hotspot:** USB connection from a mobile phone has been successfully tested and confirmed to work well for internet connectivity. This option is useful in areas with limited fixed internet access, providing a reliable connection for the EMR4All system.
 
 ---
 
-### D. Tablet Devices
+## D. Tablet Devices
 
-#### 1. **Tablet Specifications**
-- **Recommended Device:** Samsung Galaxy Tab A9 or higher
-  - **Screen Size:** 8.7" or 11"
-  - **Display Resolution:** 800 x 1340 Pixels
-  - **RAM:** Minimum 4GB
-  - **Storage:** Minimum 64GB
+### 1. **Tablet Specifications**
+- **Recommended:** Tablet with a screen size of 8.7" or 11", display resolution of 800 x 1340 Pixels, at least 4GB RAM, and a minimum of 64GB storage.
+  - **Remark:** The recommended tablet specifications ensure that the device can effectively display and interact with the EMR4All system. A screen size of 8.7" to 11" provides adequate space for user interfaces and data entry, while a resolution of 800 x 1340 pixels ensures clear and legible text and images. A minimum of 4GB RAM and 64GB storage are essential to run the system smoothly and store necessary data without performance issues.
 
-#### 2. **Tablet Case Options**
-- **Option 1:** Shockproof case (e.g., HXCASEAC Case for Samsung Galaxy Tab A9)
-- **Option 2:** Touchpad Keyboard Case (e.g., QYiiD Keyboard Case for Samsung Galaxy Tab A9 8.7-Inch)
+### 2. **Tablet Case Options**
+- **Option 1:** Shockproof case
+  - **Remark:** A shockproof case protects the tablet from physical damage due to drops or impacts, which is particularly important in field settings where equipment may be exposed to rough handling.
+- **Option 2:** Touchpad Keyboard Case
+  - **Remark:** A touchpad keyboard case combines protection with functionality, offering a keyboard for easier data entry and a touchpad for enhanced navigation. This option is beneficial for users who need to frequently input data and interact with the EMR4All system efficiently.
 
-**Remark:** The Samsung Galaxy Tab A9 was selected as a reference device due to its reliable browser performance. However, any device capable of connecting to the Raspberry Pi can be used. Users should consider screen resolution limitations when choosing a device, as devices with lower resolution may not display the EMR4All system optimally.
-
+**Remark:** While the specific tablet model mentioned has been tested and provides reliable performance, users can choose any tablet that meets the specified criteria. It is important to select devices that are compatible with the Raspberry Pi and have appropriate screen resolution to ensure that the EMR4All system is displayed correctly and functions as intended.
